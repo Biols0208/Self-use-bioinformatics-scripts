@@ -15,7 +15,7 @@ The main creators include:
   <tr>
     <td>李硕</td>
     <td>Biols0208</td>
-    <td>lishuo6008@outlook.com / lishuo@ysfri.ac.cn <img width="432" height="24" alt="image" src="https://github.com/user-attachments/assets/bb8e63bc-e066-4209-9187-ecdc978c99cc" />
+    <td>lishuo6008@outlook.com / lishuo@ysfri.ac.cn<img width="432" height="24" alt="image" src="https://github.com/user-attachments/assets/bb8e63bc-e066-4209-9187-ecdc978c99cc" />
 </td>
     <td>https://bioinformls.com  https://www.researchgate.net/profile/Shuo_Li37 </td>
   </tr>
